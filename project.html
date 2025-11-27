@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .s0{
+            background-color: black;
+            color: white;
+            text-align: center;
+        }
+     .navsec{
+            text-decoration: none;
+    background-color: beige;
+            border-radius: 50px;
+            padding: 10px 20px 10px 20px;
+        color: blue;
+        }
+        .navsec:hover{
+            background-color: blue;
+            color: white
+        }
+         nav{
+            display: flex;
+            justify-content: flex-end;
+            background-color: white;
+            gap: 10px;
+            box-shadow: 10px 5px 10px grey;
+        
+        }
+        .main{
+            animation-name: slide;
+            position: relative;
+            animation: slide 2s infinite alternate;
+        }
+        @keyframes slide{
+            from{left: -30px;opacity: 0.3;}
+            to{left: 30px;opacity: 1;}
+        }
+        .main1{
+            color: brown ;
+            height: 150px;
+            width: 1500px;
+            border: 2px solid black ;
+            font-style: italic;
+            font-family: -apple-system ;
+            font-weight: bold;
+            letter-spacing: normal;
+        }
+        .main2{
+            background-color: bisque;
+            display: flex;
+            gap: 60px;
+        }
+        img{
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+        .main2 {
+        display: flex;
+        background-color: bisque;
+    }
+
+        .s1{
+            margin-top: 30px;
+            margin-bottom: 30px;
+            margin-left: 50px;
+            background-color:plum;
+            padding: 20px 20px 10px 20px ;
+            border-radius: 50px;
+        }
+        .s2{
+            margin-top: 30px;
+            margin-bottom: 30px;
+            margin-left: 50px;
+            background-color: plum;
+            padding: 20px 20px 10px 20px ;
+            border-radius: 50px;
+        }
+        .s3{
+            margin-top: 30px;
+            margin-bottom: 30px;
+            margin-left: 50px;
+            background-color:plum;
+            padding: 20px 20px 10px 20px ;
+            border-radius: 50px;
+        }
+        /* .i1{margin: 10px 10px 10px 10px;
+        }*/
+        .s4{
+            background-color: black;
+            color: white;
+            text-align: center;
+            font-weight: bold;
+        }
+        .main3{
+            background-color: lightblue;
+        }
+        .s6{
+            text-align: center;
+        }
+        .sub{
+            border-radius: 30px;
+            padding: 10px 20px 10px 20px ;
+            background-color: blueviolet;
+            color: white;
+        }
+        .s7{
+            border-radius: 50px;
+            padding: 10px 10px 10px 10px ;
+        }
+        .s9{
+            background-color: white;
+            border-radius: 50px;
+            margin-left: 600px;
+            margin-right: 600px;
+        }
+        .s5{
+    
+            background-color: grey;
+        }
+        .s8{
+            border-radius: 20px 20px;
+            padding: 20px 20px 20px 20px;
+        }
+        #s8{
+            margin-left: 600px;
+            margin-right: 600px;
+            display: flex;
+            flex-direction: column;
+            padding-left: 130px;
+            background-color: gray;
+            text-decoration: underline;
+        }
+        /* ============================
+   RESPONSIVE DESIGN
+   ============================ */
+
+/* Large tablets & small laptops (max-width: 1024px) */
+@media (max-width: 1024px) {
+    .main1 {
+        max-width: 700px;
+        font-size: 16px;
+    }
+    .main2 {
+        gap: 30px;
+    }
+    nav a {
+        padding: 8px 15px;
+    }
+}
+
+/* Tablets (max-width: 768px) */
+@media (max-width: 768px) {
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .main1 {
+        max-width: 90%;
+        font-size: 15px;
+    }
+    .card img {
+        width: 250px;
+        height: 170px;
+    }
+
+    .s6 input {
+        width: 80%;
+    }
+}
+
+/* Mobile phones (max-width: 480px) */
+@media (max-width: 480px) {
+
+    h1, h2 {
+        font-size: 20px;
+    }
+
+    .s0 p {
+        font-size: 14px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        width: 80%;
+        text-align: center;
+    }
+
+    .main1 {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .card img {
+        width: 200px;
+        height: 150px;
+    }
+
+    footer a {
+        width: 60%;
+        font-size: 14px;
+    }
+
+    .s6 input {
+        width: 90%;
+    }
+
+    .sub {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
+.s1:hover{
+    transform: translateY(-30px);
+}
+.s2:hover{
+    transform: translateY(-30px);
+}
+.s3:hover{
+    transform: translateY(-30px);
+}
+.resume{
+    background-color: white;
+    border-radius: 50px;
+    text-decoration: none;
+    width: 25%;
+    padding: 10px;
+    font-weight: bold;
+    border: 1px solid wheat;
+}
+.resume:hover{
+    background-color: blue;
+    color: white;
+}
+h4{
+    color: white;
+    text-align: center;
+    font-weight: 20;
+    font-style: normal;
+    margin-left: 600px;
+    margin-right: 600px;
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <h2 style="text-align: center;">Welcome To My Portfolio Page</h2>
+        <nav>
+            <a href="#home"  class="navsec">Home</a>
+            <a href="#about"  class="navsec">About</a>
+            <a href="#internship" class="navsec">Internship</a>
+            <a href="#skills"  class="navsec">Skills</a>
+            <a href="#contact"  class="navsec">Contact</a>
+        </nav>
+    </header>
+    <main>
+            <section id="home">
+                <div class="s0">
+            <h1 class="main"><b>Hi, I am Fathimath Safa--a passionate web developer</b></h1>
+                <p>I specialize in building fast, responsive website using React and Node.js</p>
+                <p>From front-end interfaces to back-end architecture, I craft efficient, scalable web solutions. </p><br><br>
+                <a href="resumes/FATHIMATH SAFA.pdf"download class="resume">Download My CV→</a> <br><br><br>
+        </div>
+
+    </section>
+                    <section id="about">
+            
+             <h2 style="text-align: center;">Who Am I?</h2>
+             <div class="main1">
+                <p>I am a front-end developer with a passion for building clean, responsive, and user-friendly 
+                    websites. i specialize in creating dynamic interfaces using HTML, CSS, and JavaScript
+                     frameworks like React.</p>
+                <p>Recently, I have started exploring back-end development with Node.js and expressed to
+                     expand my skill set and understand full-stack workflows.I enjoy learning new 
+                     technologies, solving real-world problems, and continously improving the way people 
+                     experince the web.</p>
+                
+        </div>
+    </section>
+    <h2 style="text-align: center;">My Works</h2>
+            <section class="main2" id="internship">
+                <div class="s1">
+                    <img src="portfolio3.jpg" width="300" height="200" class="i1">
+                    <center><a href="https://github.com/fathimathsafa1026-code/portfolio.git" style="text-decoration: none;">Built a Portfolio Page</a></center>
+                </div>    
+            <div class="s2">
+                <img src="frontend3.jpg" width="300" height="200" class="i1">
+                <center><h5>Built a responsive front-end Designs</h5></center>
+            </div>
+            <div class="s3">
+                <img src="website4.jpg" width="300px" height="200px">
+                <center><h5>Built a website using HTML, CSS and Js</h5></center>
+            </div>
+        </section>
+            <section id="skills">
+                <h2 style="text-align: center;">My Skills</h2>
+                <div class="s4">
+                    <p>Front-End Development</p>
+                    <p>Languages:HTML5,CSS3,JavaScript</p>
+                    <p>Frameworks/Libraries: React.js</p>
+                    <p>Styling: Tailwind CSS, Bootstrap</p>
+                    <p>Version Control:Git,GitHUB</p>
+                    <p>Tools: VScode</p><br>
+                    <p>Soft Skills/Collaboration</p>
+                    <p>Problem Solving & Debugging</p>
+                    <p>Attention to detail & Design Sensitivity</p>
+                    <p>Time Managment & Self-learning</p>
+                    <p>Adaptability and curiosity for new Technologies</p><br>
+                </div>
+            </section>
+            <h2 style="text-align: center;">GET IN TOUCH WITH ME</h2>
+            <section class="main3" id="contact">
+                <form class="s6"><br>
+                    <div class="s9">
+                        <h2>Contact Me</h2>
+                    
+                    <input class="s7" type="text" name="fullname" id="fname" required placeholder="FULL NAME"><br><br>
+<input class="s7" type="email" name="email" id="email" placeholder="EMAIL ID"><br><br>
+<input class="s7" type="number" name="mobile number" id="number" placeholder="MOBILE NUMBER"><br><br>
+<input class="s8" type="text" name="message" id="message" placeholder="YOUR MESSAGE"><br><br>
+<button class="sub" onclick="displayalert()">Send Message</button><br><br> 
+<script>
+    function displayalert(){
+        let x=alert("Sorry you cannot submit the form there is no back-end connection here")
+    }
+</script>          
+               </div> </form><br>
+            </section><br>
+        <div class="s5">
+            <footer><br>
+                <h4 style="text-align: center;">LinkedIn     |      GitHub</h4>
+    
+                <p style="text-align: center; color: white;"> 2025 &copy; developed by Fathimath Safa</p><br>
+            </footer>
+        </div>
+    </main>
+</body>
+</html>
